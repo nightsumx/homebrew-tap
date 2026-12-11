@@ -6,7 +6,7 @@ class Wisp < Formula
   homepage "https://github.com/nightsumx/wisp"
   url "https://github.com/nightsumx/wisp/releases/download/v0.1.0/wisp-0.1.0-darwin-arm64.tar.gz"
   version "0.1.0"
-  sha256 "b2642b6427088c84bc1299427c8f8ed90d664ac8b386a97f5da78fc45dd177f3"
+  sha256 "1e069c98446c34ed34a1a82de7ca15a5634e711cb7200405309afd8675f42649"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/nightsumx/wisp.git", branch: "main"
 
