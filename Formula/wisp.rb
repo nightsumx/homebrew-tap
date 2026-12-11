@@ -4,9 +4,9 @@
 class Wisp < Formula
   desc "Tiny 891 KiB Rust OS that boots in 60ms — instant Linux-compatible sandboxes"
   homepage "https://github.com/nightsumx/wisp"
-  url "https://github.com/nightsumx/wisp/releases/download/v0.1.0/wisp-0.1.0-darwin-arm64.tar.gz"
-  version "0.1.0"
-  sha256 "1e069c98446c34ed34a1a82de7ca15a5634e711cb7200405309afd8675f42649"
+  url "https://github.com/nightsumx/wisp/releases/download/v0.2.0/wisp-0.2.0-darwin-arm64.tar.gz"
+  version "0.2.0"
+  sha256 "cf11a5d48d3978ce18693a208eb3f3706971823d1695787c6b371047fa081847"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/nightsumx/wisp.git", branch: "main"
 
